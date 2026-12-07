@@ -47,6 +47,7 @@ class Esmf(MakefilePackage, PythonExtension):
     # Develop is a special name for spack and is always considered the newest version
     version("develop", branch="develop")
     # TODO: remove 9.0.0 beta tags once officially released
+    version("9.0.0b20", commit="2d4f0914a6cda94b9035c6754b970d4f01f3de30")
     version("9.0.0b18", commit="c12f7f42f7c6e95ede1a19c0b596f36d714620c3")
     version("9.0.0b17", commit="45870de0c59f2c79f8444dd909b2f628bce81442")
     version("9.0.0b11", commit="02c51688281c120543404a0f46a380c9722e9929")
